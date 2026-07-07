@@ -24,5 +24,7 @@ Display specific parameters
 <img width="902" height="705" alt="image" src="https://github.com/user-attachments/assets/67c83a27-dc4d-4f51-bb90-45fa47ae66ad" />
 
 # 7. How to check which parameter files which can be change dynamically ?
+<img width="935" height="762" alt="image" src="https://github.com/user-attachments/assets/c4962755-83a8-4d78-b877-49aec36d8877" />
 
 # 8. How to check which parameter files cannot be changed?
+<img width="897" height="745" alt="image" src="https://github.com/user-attachments/assets/c366347a-8fc0-4bd0-b3c2-355eb8527f48" />
