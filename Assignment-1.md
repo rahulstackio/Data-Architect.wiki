@@ -1,4 +1,4 @@
-1. Create pfile from spfile to location '/home/oracle/init<sid.ora>'
+### 1. Create pfile from spfile to location '/home/oracle/init<sid.ora>'
 <img width="722" height="150" alt="image" src="https://github.com/user-attachments/assets/f8d4a3d5-aa6c-420f-8b03-b683974163d5" />
 
 <img width="731" height="330" alt="image" src="https://github.com/user-attachments/assets/2ebb4f20-5d3b-4318-8e1d-65c22a75d0e7" />
