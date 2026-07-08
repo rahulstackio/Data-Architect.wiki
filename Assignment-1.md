@@ -4,6 +4,8 @@
 <img width="731" height="330" alt="image" src="https://github.com/user-attachments/assets/2ebb4f20-5d3b-4318-8e1d-65c22a75d0e7" />
 
 ### 2. Create password file with sys password as oracle1
+<img width="802" height="557" alt="image" src="https://github.com/user-attachments/assets/aadd65e2-b6eb-442f-8b4e-6497437a4274" />
+
 
 ### 3. Create parameterfile in different location /u01 & start the DB to up and running condition.
 <img width="900" height="635" alt="image" src="https://github.com/user-attachments/assets/92f6da78-ffaa-4b67-be02-6867e3941490" />
