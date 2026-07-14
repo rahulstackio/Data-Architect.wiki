@@ -1,6 +1,6 @@
 ### Create a tablespace sha_tb01.
 <img width="737" height="157" alt="image" src="https://github.com/user-attachments/assets/256f1305-7deb-4aea-ace3-032806e20003" />
-
+<br>
 Verifying the tablespace
 <img width="520" height="146" alt="image" src="https://github.com/user-attachments/assets/209874c8-110e-4c72-9fce-746ad5c8fde7" />
 
