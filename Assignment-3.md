@@ -1,26 +1,50 @@
-USER Administration:
-Create a user named as SHAUSR
-How to check number of user and their account status at DB level?
-How to lock user account?
-How to unlock User account?
-How to identify the default tablespace allocated to particular user?
-How to drop a user normally and with cascade option?
-*HOW to check system privilege assinged to a user?
-How to check Object privilege assinged to a user?
-How to check what roles is assinged to a user?
-Create a script to Kill all session of a specific user?
-PRIVILEGES:
-Grant system privs (Create session, create tablespace) to user SHAUSR.
-Grant system privs (Create session, create tablespace) to user SHAUSR1
-admin option.
-How to check which user has admin privs?
-with
-Grant object privs (Select, Insert) to user SHAUSR to access and insert
-HR.Employees tables.
-Grant object privs (Select, Update) to user SHAUSRI to access and append
-HR.Employees tables with Grant option.
-* Create a read user "SHA_READ" and grant Select privs to access all HR
-Schemas database objects. (With Script)
-Revoke system privs (Create session, create tablespace) from user SHAUSR.
-Revoke object privs (Select, Insert) from user SHAUSR to restrict access
-HR.Employees tables.
+# USER Administration:
+### Create a user named as SHAUSR
+Creating the user 
+<img width="522" height="157" alt="image" src="https://github.com/user-attachments/assets/24cbc167-a840-4ce7-8898-848c45426cf6" />
+Verifying
+<img width="932" height="237" alt="image" src="https://github.com/user-attachments/assets/46505a52-1fd0-4ddf-8215-794647252973" />
+
+### How to check number of user and their account status at DB level?
+<img width="952" height="570" alt="image" src="https://github.com/user-attachments/assets/62b596aa-38ec-469d-849c-0143be7ab2a0" />
+
+### How to lock user account?
+<img width="586" height="101" alt="image" src="https://github.com/user-attachments/assets/65afd18a-44e0-41cd-81ea-69431d4cff19" />
+Verifying
+<img width="907" height="257" alt="image" src="https://github.com/user-attachments/assets/b52b9c23-6df9-4ed5-80f1-fe7246fa6b32" />
+
+### How to unlock User account?
+<img width="882" height="282" alt="image" src="https://github.com/user-attachments/assets/57ea7760-7a0c-4e5b-9d5f-eb9e53185e60" />
+
+### How to identify the default tablespace allocated to particular user?
+<img width="877" height="257" alt="image" src="https://github.com/user-attachments/assets/640817ff-d173-47ff-9379-3837bbd36f9d" />
+
+### How to drop a user normally and with cascade option?
+Normally
+<img width="412" height="147" alt="image" src="https://github.com/user-attachments/assets/cd7e9b11-2bb4-46f2-960c-60c1772c17db" />
+Cascade
+<img width="477" height="97" alt="image" src="https://github.com/user-attachments/assets/32160ecd-d452-44e8-b45e-8e92b70956d9" />
+Verifying
+<img width="637" height="157" alt="image" src="https://github.com/user-attachments/assets/ddb72891-4a85-493a-b19c-886fbfeb9c66" />
+
+### HOW to check system privilege assinged to a user?
+<img width="620" height="102" alt="image" src="https://github.com/user-attachments/assets/166405d1-a8a3-41a8-824e-1f4acd145999" />
+
+### How to check Object privilege assinged to a user?
+<img width="777" height="97" alt="image" src="https://github.com/user-attachments/assets/e89190d2-ffad-4870-8c93-f88b2c78389f" />
+
+### How to check what roles is assinged to a user?
+<img width="737" height="92" alt="image" src="https://github.com/user-attachments/assets/394e6fa8-4657-4d32-8d9d-6916cc80df91" />
+
+### Create a script to Kill all session of a specific user?
+<img width="732" height="165" alt="image" src="https://github.com/user-attachments/assets/f316be96-d1ca-4fe3-8cc2-ed28645afd70" />
+
+# PRIVILEGES:
+### Grant system privs (Create session, create tablespace) to user SHAUSR.
+### Grant system privs (Create session, create tablespace) to user SHAUSR1 admin option.
+### How to check which user has admin privs?
+### Grant object privs (Select, Insert) to user SHAUSR to access and insert HR.Employees tables.
+### Grant object privs (Select, Update) to user SHAUSRI to access and append HR.Employees tables with Grant option.
+### Create a read user "SHA_READ" and grant Select privs to access all HR Schemas database objects. (With Script)
+### Revoke system privs (Create session, create tablespace) from user SHAUSR.
+### Revoke object privs (Select, Insert) from user SHAUSR to restrict access HR.Employees tables.
