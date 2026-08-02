@@ -41,10 +41,26 @@ Verifying
 
 # PRIVILEGES:
 ### Grant system privs (Create session, create tablespace) to user SHAUSR.
+<img width="640" height="186" alt="image" src="https://github.com/user-attachments/assets/7f8f801e-ed18-45d0-a737-50a1eed3d5a6" />
+Verifying
+<img width="725" height="191" alt="image" src="https://github.com/user-attachments/assets/00535b0c-1afa-43a4-a93f-c847b70ce132" />
+
 ### Grant system privs (Create session, create tablespace) to user SHAUSR1 admin option.
+<img width="591" height="167" alt="image" src="https://github.com/user-attachments/assets/a01039e2-afba-43bf-8994-bc68ec229427" />
+Verifying
+<img width="735" height="237" alt="image" src="https://github.com/user-attachments/assets/07f58759-3903-4e24-99e0-29d09dabbd6c" />
+
 ### How to check which user has admin privs?
+<img width="756" height="617" alt="image" src="https://github.com/user-attachments/assets/36acc67d-801c-4026-bbfe-08717c5d9958" />
+
 ### Grant object privs (Select, Insert) to user SHAUSR to access and insert HR.Employees tables.
+<img width="370" height="170" alt="image" src="https://github.com/user-attachments/assets/ec684fec-c1d7-43f1-bc1a-7ef815663923" />
+Verifying
+<img width="786" height="656" alt="image" src="https://github.com/user-attachments/assets/ae57c70e-3b1f-4ccb-bf34-68d7b3e52ad9" />
+
 ### Grant object privs (Select, Update) to user SHAUSRI to access and append HR.Employees tables with Grant option.
+<img width="352" height="212" alt="image" src="https://github.com/user-attachments/assets/7454e9f1-2ca1-4d03-9bcc-0f4301d90538" />
+
 ### Create a read user "SHA_READ" and grant Select privs to access all HR Schemas database objects. (With Script)
 ### Revoke system privs (Create session, create tablespace) from user SHAUSR.
 ### Revoke object privs (Select, Insert) from user SHAUSR to restrict access HR.Employees tables.
