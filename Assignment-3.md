@@ -62,5 +62,10 @@ Verifying
 <img width="352" height="212" alt="image" src="https://github.com/user-attachments/assets/7454e9f1-2ca1-4d03-9bcc-0f4301d90538" />
 
 ### Create a read user "SHA_READ" and grant Select privs to access all HR Schemas database objects. (With Script)
+Not Done
+
 ### Revoke system privs (Create session, create tablespace) from user SHAUSR.
+<img width="352" height="107" alt="image" src="https://github.com/user-attachments/assets/990a793a-37e2-449f-a079-35e41df1f796" />
+
 ### Revoke object privs (Select, Insert) from user SHAUSR to restrict access HR.Employees tables.
+<img width="432" height="192" alt="image" src="https://github.com/user-attachments/assets/712946dc-c0f0-41e6-bbbd-4cf63229f21c" />
