@@ -28,3 +28,7 @@
 
 ### Backup incremental level 1 database;
 <img width="1427" height="406" alt="image" src="https://github.com/user-attachments/assets/a014b30b-71a5-4e60-a3d1-967303f096c2" />
+
+
+# Restore
+
