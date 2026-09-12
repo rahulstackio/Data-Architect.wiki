@@ -1,6 +1,7 @@
 # Backup
 ### Starting rman for backup
 <img width="975" height="491" alt="image" src="https://github.com/user-attachments/assets/601c0c15-6f51-4c13-9f0f-d8c8447e4339" />
+Startup Database
 
 ### Check the list of backup
 <img width="1140" height="782" alt="image" src="https://github.com/user-attachments/assets/9cf721f7-0d35-41b1-acf1-81d11bacdd22" />
@@ -33,3 +34,19 @@
 # Restore
 
 ### Backup database plus archivelog
+<img width="1432" height="712" alt="image" src="https://github.com/user-attachments/assets/20311005-4ddc-47c8-9003-7c2d24a43e69" />
+
+## If SPfile is removed
+### Removing spfile
+<img width="642" height="331" alt="image" src="https://github.com/user-attachments/assets/895fbddf-ea36-46ce-8e45-55c93538c0df" />
+<img width="330" height="130" alt="image" src="https://github.com/user-attachments/assets/18d7766a-09e8-4874-8edd-63f6a20fb78a" />
+
+## Starting a database without a spfile
+<img width="986" height="412" alt="image" src="https://github.com/user-attachments/assets/d660bc2e-5594-4ded-825e-0188785c0ed2" />
+
+## Restoring SPfile
+### Starting up in Nomount
+<img width="912" height="532" alt="image" src="https://github.com/user-attachments/assets/11799f30-5ab6-491a-a0d5-707e9f9ef36c" />
+Creating a temporary instance
+
+### Restoring spfile 
