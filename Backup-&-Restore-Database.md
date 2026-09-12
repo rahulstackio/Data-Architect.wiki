@@ -17,4 +17,14 @@
 ### Backup current controlfile
 <img width="1552" height="331" alt="image" src="https://github.com/user-attachments/assets/c7ce2142-d002-4382-bc70-380fb55d2759" />
 
-### Backup datafile'/u01/app/oracle/oradata/PROD/users01.dbf'
+### Backup datafile'u01/app/oracle/oradata/ORCL/users01.dbf'
+<img width="1465" height="722" alt="image" src="https://github.com/user-attachments/assets/791b16eb-2e44-4f96-a209-03eb1bae573b" />
+
+### Backup tablespace users
+<img width="1437" height="327" alt="image" src="https://github.com/user-attachments/assets/1da42228-70a3-4975-a456-9a7b22a08d10" />
+
+### Backup incremental level 0 database;
+<img width="1462" height="392" alt="image" src="https://github.com/user-attachments/assets/6ec45523-b7c7-49a4-9113-1af71bcd230a" />
+
+### Backup incremental level 1 database;
+<img width="1427" height="406" alt="image" src="https://github.com/user-attachments/assets/a014b30b-71a5-4e60-a3d1-967303f096c2" />
