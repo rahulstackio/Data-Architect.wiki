@@ -50,3 +50,14 @@ Startup Database
 Creating a temporary instance
 
 ### Restoring spfile 
+<img width="972" height="511" alt="image" src="https://github.com/user-attachments/assets/34b349aa-ff1f-4038-a872-d6706a163b8f" />
+### Checking the path of the backuped Spfile 
+<img width="910" height="672" alt="image" src="https://github.com/user-attachments/assets/e0cb3bed-e95a-4e4b-8b6e-567a18a4011d" />
+### Restoring 
+<img width="1376" height="762" alt="image" src="https://github.com/user-attachments/assets/fa0b8433-a74c-47a5-9086-5bfd904c9ea8" />
+
+## If Control file is missing 
+<img width="1227" height="500" alt="image" src="https://github.com/user-attachments/assets/ad0109ae-39ab-4903-81f6-8d85043e9bff" />
+### Restoring control file
+Finding the path of the backuped controlfile
+<img width="705" height="282" alt="image" src="https://github.com/user-attachments/assets/e0082fd5-753b-40f1-b052-810d58cd2ab8" />
