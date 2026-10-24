@@ -61,3 +61,11 @@ Creating a temporary instance
 ### Restoring control file
 Finding the path of the backuped controlfile
 <img width="705" height="282" alt="image" src="https://github.com/user-attachments/assets/e0082fd5-753b-40f1-b052-810d58cd2ab8" />
+<img width="797" height="132" alt="image" src="https://github.com/user-attachments/assets/714f91bb-f0a1-4f16-823d-28ab518e5cf3" />
+### Startup nomount
+<img width="436" height="190" alt="image" src="https://github.com/user-attachments/assets/ce2e9cb8-2304-4261-8046-a066d143b6e7" />
+<img width="1215" height="195" alt="image" src="https://github.com/user-attachments/assets/bdd13ee2-4d62-4b41-bdd8-14b860029a0c" />
+<img width="311" height="142" alt="image" src="https://github.com/user-attachments/assets/83c7b449-ab1b-4de6-869d-007ea9576feb" />
+## Restore Database
+Removing database
+
