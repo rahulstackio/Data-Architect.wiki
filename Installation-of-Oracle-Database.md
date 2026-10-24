@@ -7,11 +7,11 @@
 <br>
 * Choose ‘bidirectional’ option in ‘drag and drop’ segment. <br> * Choose ‘bidirectional’ option in ‘shared clipboard’ segment.
 <img width="482" height="232" alt="image" src="https://github.com/user-attachments/assets/d0f9db2f-1cdb-4e6b-9882-ea413e2032e8" />
-### Restart
+Restart <br>
 <img width="220" height="42" alt="image" src="https://github.com/user-attachments/assets/db43ec55-e0d9-47b0-80bb-0a76e68cb92b" />
-### Choose ‘Shared folders settings’ in the ‘Shared Folders’ option.
-<img width="455" height="145" alt="image" src="https://github.com/user-attachments/assets/95c6199a-61b1-4d90-9fc5-065ca9dc5971" />
-### Select the software from the location and check on AUTOMOUNT & MAKE PERMANENT
+Choose ‘Shared folders settings’ in the ‘Shared Folders’ option.
+<img width="455" height="145" alt="image" src="https://github.com/user-attachments/assets/95c6199a-61b1-4d90-9fc5-065ca9dc5971" /> <br>
+Select the software from the location and check on AUTOMOUNT & MAKE PERMANENT
 <img width="702" height="407" alt="image" src="https://github.com/user-attachments/assets/9e9ce4c4-0973-4283-8320-9b812c353e2c" />
 
 ### Changing the root password
