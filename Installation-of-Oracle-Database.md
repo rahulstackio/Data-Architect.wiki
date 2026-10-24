@@ -5,7 +5,7 @@
 <br>
 <img width="577" height="137" alt="image" src="https://github.com/user-attachments/assets/06aa9911-b2c0-492a-b615-60e20b6d33e8" />
 <br>
-###  Choose ‘bidirectional’ option in ‘drag and drop’ segment. <br> • Choose ‘bidirectional’ option in ‘shared clipboard’ segment.
+Choose ‘bidirectional’ option in ‘drag and drop’ segment. <br> • Choose ‘bidirectional’ option in ‘shared clipboard’ segment.
 <img width="482" height="232" alt="image" src="https://github.com/user-attachments/assets/d0f9db2f-1cdb-4e6b-9882-ea413e2032e8" />
 ### Restart
 <img width="220" height="42" alt="image" src="https://github.com/user-attachments/assets/db43ec55-e0d9-47b0-80bb-0a76e68cb92b" />
