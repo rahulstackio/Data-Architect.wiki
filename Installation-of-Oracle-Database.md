@@ -17,6 +17,7 @@
 
 ### Login with root user
 open - https://oracle-base.com/articles/19c/oracle-db-19c-installation-on-oracle-linux-7
+<br>
 <img width="962" height="256" alt="image" src="https://github.com/user-attachments/assets/2ba72059-1679-4b5e-9103-f1477680a403" />
 <img width="631" height="50" alt="image" src="https://github.com/user-attachments/assets/e8acd3a4-d584-44e7-8864-f1de0d581be7" />
 For Insert - Shift + i
