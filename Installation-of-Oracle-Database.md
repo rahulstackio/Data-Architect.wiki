@@ -1,7 +1,10 @@
 ### Add shared folder than run
 <img width="307" height="365" alt="image" src="https://github.com/user-attachments/assets/06230e05-b324-41a2-9425-4604bdf9d6fd" />
+<br>
 <img width="435" height="212" alt="image" src="https://github.com/user-attachments/assets/c7399a01-dd0f-4eef-b641-837c3d4e8492" />
+<br>
 <img width="577" height="137" alt="image" src="https://github.com/user-attachments/assets/06aa9911-b2c0-492a-b615-60e20b6d33e8" />
+<br>
 ### Choose ‘bidirectional’ option in ‘drag and drop’ segment. <br> • Choose ‘bidirectional’ option in ‘shared clipboard’ segment.
 <img width="482" height="232" alt="image" src="https://github.com/user-attachments/assets/d0f9db2f-1cdb-4e6b-9882-ea413e2032e8" />
 ### Restart
