@@ -66,6 +66,17 @@ Finding the path of the backuped controlfile
 <img width="436" height="190" alt="image" src="https://github.com/user-attachments/assets/ce2e9cb8-2304-4261-8046-a066d143b6e7" />
 <img width="1215" height="195" alt="image" src="https://github.com/user-attachments/assets/bdd13ee2-4d62-4b41-bdd8-14b860029a0c" />
 <img width="311" height="142" alt="image" src="https://github.com/user-attachments/assets/83c7b449-ab1b-4de6-869d-007ea9576feb" />
-## Restore Database
-Removing database
+## Restore Database <br>
+Creating a condition by Removing database
+<img width="637" height="367" alt="image" src="https://github.com/user-attachments/assets/ae4937a0-5bc4-4e1d-aed8-2a4f24eb6d04" />
+
+## Restoring database
+<img width="1491" height="332" alt="image" src="https://github.com/user-attachments/assets/7d77db42-ff4e-4203-8650-d1943d3ba9ae" /> <br>
+## Recover database
+<img width="1062" height="242" alt="image" src="https://github.com/user-attachments/assets/80080a74-ee02-4b75-a819-1000edb9e698" />
+
+# Connect one database to another
+### Checking up the IP
+<img width="782" height="562" alt="image" src="https://github.com/user-attachments/assets/81e0834d-535a-4922-aa64-91b0ba297b08" />
+
 
