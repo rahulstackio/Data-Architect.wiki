@@ -13,3 +13,14 @@
 <img width="702" height="291" alt="image" src="https://github.com/user-attachments/assets/ed514652-ad14-4ebf-9465-889e759bdd8d" />
 <img width="852" height="536" alt="image" src="https://github.com/user-attachments/assets/9faa812b-f052-4bf1-a754-a93f94040b2a" />
 <img width="1012" height="542" alt="image" src="https://github.com/user-attachments/assets/4ceac7ee-fc98-4c8b-b79e-330f84d39258" />
+<img width="902" height="550" alt="image" src="https://github.com/user-attachments/assets/8602e783-dd14-490b-b0ab-299a21a61c80" />
+<img width="572" height="225" alt="image" src="https://github.com/user-attachments/assets/47ef755c-9805-4415-b787-f1417289e72a" />
+<img width="512" height="165" alt="image" src="https://github.com/user-attachments/assets/0354eeea-f175-4805-872c-c226bf50b9c8" />
+<img width="897" height="167" alt="image" src="https://github.com/user-attachments/assets/1b96dc65-31ca-4864-93e8-7a823f0bcc5d" />
+<img width="892" height="142" alt="image" src="https://github.com/user-attachments/assets/bab0c09c-f0e9-445e-929a-84f109709ef2" />
+<img width="995" height="410" alt="image" src="https://github.com/user-attachments/assets/7d3ca4d9-10ab-4cb1-a2da-0e55c1d78c2f" />
+### Checking all the control files
+<img width="812" height="287" alt="image" src="https://github.com/user-attachments/assets/ce921579-48d6-45a6-92c0-8cb6ee65b0c1" />
+### Checking redo log file
+<img width="1141" height="465" alt="image" src="https://github.com/user-attachments/assets/05041500-132c-4b47-92d6-836d9ae7a06b" />
+## PDB
