@@ -24,3 +24,9 @@
 ### Checking redo log file
 <img width="1141" height="465" alt="image" src="https://github.com/user-attachments/assets/05041500-132c-4b47-92d6-836d9ae7a06b" />
 ## PDB
+<img width="627" height="130" alt="image" src="https://github.com/user-attachments/assets/a30eea62-60cd-4efb-bfb3-d6f222842468" />
+<img width="517" height="105" alt="image" src="https://github.com/user-attachments/assets/571cf885-e038-42f3-9dbe-3f81a2e6df94" />
+<img width="607" height="207" alt="image" src="https://github.com/user-attachments/assets/ced1ace7-9cf4-4293-870c-af82c2464b7f" />
+<img width="762" height="231" alt="image" src="https://github.com/user-attachments/assets/88566e5a-d5df-40ff-9c96-6055a3e8fa77" />
+<img width="1232" height="217" alt="image" src="https://github.com/user-attachments/assets/12a7df52-50fe-4361-83f9-8d89e56eed63" />
+<img width="421" height="165" alt="image" src="https://github.com/user-attachments/assets/de40febc-4c96-45b1-8126-31d6507200ab" />
